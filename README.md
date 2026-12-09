@@ -3,6 +3,10 @@
 Programmatic access to the domain sales that [soldnames.com](https://soldnames.com/) collects: the same search the
 site offers, a daily download of recent sales, and your key's usage. JSON over HTTPS, one API key per customer.
 
+**Getting access.** The API is available upon request for partners and researchers who want to query the data
+programmatically. Get in touch at [api@soldnames.com](mailto:api@soldnames.com) with a line about who you are and what
+you plan to do with the data, and we will send you a key.
+
 Base URL: `https://soldnames.com/v1/`
 
 ## Authentication
